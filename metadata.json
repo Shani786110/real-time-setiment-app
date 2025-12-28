@@ -1,0 +1,5 @@
+{
+  "name": "Sentix: Real-Time Sentiment Pulse",
+  "description": "A high-performance sentiment analysis dashboard that monitors simulated social media streams in real-time. It leverages Gemini to perform deep emotional analysis, entity extraction, and trend forecasting for any user-defined topic.",
+  "requestFramePermissions": []
+}
